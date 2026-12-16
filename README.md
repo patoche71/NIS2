@@ -4,6 +4,8 @@ Cette grille Excel aide une petite structure française à répondre à trois qu
 
 **[Télécharger la grille Excel (.xlsx)](https://github.com/patoche71/NIS2/raw/refs/heads/main/Grille_NIS2_PME_Collectivites.xlsx)**
 
+**Version 1.0 du modèle**, publiée le 16 décembre 2026. La date de votre propre évaluation se saisit dans l’onglet **Périmètre**, au champ **Date de la revue**.
+
 ## Pourquoi cette grille aujourd’hui ?
 
 La première directive européenne NIS, adoptée en 2016, visait notamment les opérateurs de services essentiels. La directive **NIS2**, adoptée le **14 décembre 2022**, étend le dispositif à davantage de secteurs et distingue les entités essentielles des entités importantes. Elle prévoit notamment que la direction approuve les mesures de gestion des risques et en supervise la mise en œuvre. Elle couvre aussi la sécurité des fournisseurs, la continuité d’activité et la notification des incidents importants. [Directive (UE) 2022/2555, articles 2, 3, 20, 21 et 23](https://eur-lex.europa.eu/eli/dir/2022/2555/oj/fra)
@@ -31,3 +33,16 @@ Les priorités servent à arbitrer les travaux selon le risque métier. L’appr
 ## Signaler une correction
 
 Pour proposer une amélioration, indiquer l’identifiant du contrôle, la modification souhaitée et, pour une évolution réglementaire, le lien vers la source officielle. Utiliser un exemple fictif pour illustrer le problème et conserver le classeur rempli et ses preuves dans l’espace interne de l’organisation. [Ouvrir une discussion dans les issues du dépôt](https://github.com/patoche71/NIS2/issues)
+
+## Licence et attribution
+
+Patrick TOUTAIN met ce classeur à disposition sous **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Vous pouvez l’utiliser, le copier, le modifier et le redistribuer, y compris dans le cadre d’une prestation payante. Si vous en partagez une copie, créditez l’auteur, conservez si possible le lien vers le dépôt d’origine et indiquez la licence. Si vous avez modifié le modèle, signalez vos changements et gardez la trace des adaptations précédentes. [Texte intégral de la licence](LICENSE) · [Version officielle en français](https://creativecommons.org/licenses/by/4.0/legalcode.fr)
+
+Vous pouvez reprendre cette mention dans une copie ou un document qui accompagne sa diffusion.
+
+> **Grille d’autoévaluation NIS2 pour les PME et les collectivités**  
+> © 2026 Patrick TOUTAIN  
+> Dépôt d’origine — [https://github.com/patoche71/NIS2](https://github.com/patoche71/NIS2)  
+> CC BY 4.0 — [https://creativecommons.org/licenses/by/4.0/](https://creativecommons.org/licenses/by/4.0/)
+
+L’onglet **Synthèse** reprend les crédits, la version et la date de publication du modèle. Dans **Repères**, la rubrique **Suivi des adaptations** permet de consigner le nom de la personne ou de l’organisme, la date et les changements apportés. Les sources réglementaires et les publications de l’ANSSI y sont créditées séparément.
